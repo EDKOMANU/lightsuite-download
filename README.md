@@ -97,6 +97,10 @@ Your documents and data are not sent anywhere. The apps use the internet only fo
 
 [Open an issue](https://github.com/EDKOMANU/lightsuite-download/issues). Say which app and version you use (**File ▸ About**), what you did, and what happened. Everyone can read issues, so please don't attach confidential documents or survey records.
 
+## Built with the work of others
+
+The apps contain open-source fonts and code by many people, among them ProseMirror, PDF.js, JSZip and the Carlito fonts. Whose work is in each app, and on what terms: [LightWord](licences/LightWord.txt), [LightSheet](licences/LightSheet.txt), [LightSlides](licences/LightSlides.txt).
+
 ---
 
 LightSuite is independent and has no connection with Microsoft. Word, Excel and PowerPoint are trademarks of Microsoft.
