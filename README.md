@@ -1,2 +1,102 @@
-# lightsuite-download
-Download the Office Suite for Data Scientists and Researchers
+# LightSuite
+
+**An office suite for data scientists and researchers.** Three small apps for documents, spreadsheets and presentations. They work with Word, Excel and PowerPoint files, and add what a survey report needs: weighted tables, analyses in R without writing code, and charts and tables that stay linked from the data to the report to the slides.
+
+Free, for Windows and Android. No account, no adverts, and your files stay on your device.
+
+### [⬇ Download the newest version](https://github.com/EDKOMANU/lightsuite-download/releases/latest)
+
+![A dashboard in LightSheet: the share of households with electricity, by type of locality, region and wealth, with confidence intervals](images/lightsheet.png)
+
+*All pictures on this page show invented data.*
+
+## Which file do I need?
+
+Open the [download page](https://github.com/EDKOMANU/lightsuite-download/releases/latest) and look under **Assets**. Each app is on its own, so take only the ones you want. They are about 2 MB each.
+
+| App | For | Windows 10 and 11 | Android 8 and later |
+|---|---|---|---|
+| **LightWord** | Documents (.docx) | `LightWord-Setup-….exe` | `LightWord-….apk` |
+| **LightSheet** | Spreadsheets, survey data, statistics | `LightSheet-Setup-….exe` | `LightSheet-….apk` |
+| **LightSlides** | Presentations (.pptx) | `LightSlides-Setup-….exe` | `LightSlides-….apk` |
+
+You don't need `latest.json` or the source code files.
+
+## Install
+
+**Windows**
+
+1. Download the `.exe` file and open it. It needs no administrator rights.
+2. Windows may say that it protected your PC, because it doesn't know the publisher yet. If you downloaded the file from this page, choose **More info**, then **Run anyway**.
+
+To remove an app, use Windows **Settings ▸ Apps**.
+
+**Android phone or tablet**
+
+1. Download the `.apk` file and open it.
+2. Android asks whether your browser may install apps. Allow it, then press **Install**.
+
+**New versions:** the apps tell you when there is one, and install it when you say so. You can also look at any time in **File ▸ About**.
+
+## What the apps do
+
+### LightSheet: from raw data to a finished table
+
+- Opens Excel, OpenDocument and CSV files, and data from **SPSS, Stata, SAS and R** with its labels. Also Parquet and Arrow, and files with more rows than Excel can hold.
+- **Cleaning by clicking:** labels, codes, missing values, duplicates and checks. Every step is kept in a log, and can be run again or turned into a Stata or R script.
+- **Survey tables** with weights, strata and clusters: frequencies, crosstabs, indicators by background characteristics, and 95% confidence intervals that allow for the design.
+- **Analyses in R without code:** regression, survival, inequality and poverty, imputation, sample size, fertility and mortality rates, life tables and more. You choose the variables, and get the results on a sheet with the R script that made them.
+- **Dashboards** with filters, maps and trends, published as one web page that holds the estimates and not the records.
+- Everyday spreadsheet work too: formulas, charts, sorting, filters, conditional formatting, comments and printing.
+
+### LightWord: long reports and manuscripts
+
+![A report in LightWord, with its headings beside the page and a numbered table](images/lightword.png)
+
+- Real pages, styles, tables, pictures, equations, footnotes, and numbered captions with lists of tables and figures.
+- **References:** your own library, citations, and a change of citation style for the whole document.
+- **Review:** tracked changes, comments with replies, and comparing two versions of a document.
+- On Windows also mail merge, reading a PDF beside the document, and turning a scan or a PDF into text you can edit.
+
+### LightSlides: slides that follow the report
+
+![A presentation in LightSlides, with a chart of urban and rural households](images/lightslides.png)
+
+- **Slides from a report:** choose tables and figures from a Word report or a workbook. When the report changes, update the slides.
+- 17 designs, and you can save the design of any presentation to use again.
+- Charts you can edit, tables, shapes, animations and transitions, speaker notes and a speaker's view.
+
+### On a phone
+
+![The three apps on a phone](images/on-a-phone.png)
+
+The same apps fit a phone or a tablet. The longer analyses are more comfortable on a wider screen.
+
+## Your files
+
+- **What you don't change stays as it was.** Parts of a file that an app can't edit are kept as Word, Excel or PowerPoint wrote them.
+- On Windows, a copy of a file is kept before it is first overwritten. Unsaved work is offered again if an app closes by accident.
+- These are early versions (0.2). Keep a copy of important files, and check important results before you publish them.
+
+## Privacy
+
+Your documents and data are not sent anywhere. The apps use the internet only for these things:
+
+- once a day, asking this page for the number of the newest version (you can switch it off in **File ▸ About**)
+- downloading an update, when you press **Update**
+- looking up a reference by its DOI, title or web address, when you add one or read a PDF beside your document
+- downloading R packages or the boundaries of a country for a map, when an analysis needs them
+
+## Good to know
+
+- **R is optional.** The survey tables and dashboards work without it. The analyses and Chart Studio use the R on your computer. If you have none, they download a version that runs inside the app (about 30 MB, once).
+- **Checked against R.** The survey estimates are tested against R's `survey` package.
+- **Help is inside the app:** press **F1** in LightSheet or LightSlides.
+
+## Questions and problems
+
+[Open an issue](https://github.com/EDKOMANU/lightsuite-download/issues). Say which app and version you use (**File ▸ About**), what you did, and what happened. Everyone can read issues, so please don't attach confidential documents or survey records.
+
+---
+
+LightSuite is independent and has no connection with Microsoft. Word, Excel and PowerPoint are trademarks of Microsoft.
