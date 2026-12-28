@@ -36,7 +36,7 @@ To remove an app, use Windows **Settings ▸ Apps**.
 1. Download the `.apk` file and open it.
 2. Android asks whether your browser may install apps. Allow it, then press **Install**.
 
-**New versions:** the apps tell you when there is one, and install it when you say so. You can also look at any time in **File ▸ About**.
+**New versions:** the apps tell you when there is one. On Windows they install it when you say so; on Android your browser downloads it, and you open the file as you did the first time. You can also look at any time in **File ▸ About**.
 
 ## What the apps do
 
@@ -85,7 +85,7 @@ The same apps fit a phone or a tablet. The longer analyses are more comfortable 
 Your documents and data are not sent anywhere. The apps use the internet only for these things:
 
 - once a day, asking this page for the number of the newest version (you can switch it off in **File ▸ About**)
-- downloading an update, when you press **Update**
+- downloading an update, when you ask for it
 - looking up a reference by its DOI, title or web address, when you add one or read a PDF beside your document
 - downloading R packages or the boundaries of a country for a map, when an analysis needs them
 
