@@ -89,6 +89,8 @@ Your documents and data are not sent anywhere. The apps use the internet only fo
 - looking up a reference by its DOI, title or web address, when you add one or read a PDF beside your document
 - downloading R packages or the boundaries of a country for a map, when an analysis needs them
 
+The whole [privacy policy](PRIVACY.md) names each service and what is sent to it.
+
 ## Good to know
 
 - **R is optional.** The survey tables and dashboards work without it. The analyses and Chart Studio use the R on your computer. If you have none, they download a version that runs inside the app (about 30 MB, once).
