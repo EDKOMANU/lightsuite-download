@@ -16,7 +16,7 @@ Open the [download page](https://github.com/EDKOMANU/lightsuite-download/release
 
 | App | For | Windows 10 and 11 | Android 8 and later |
 |---|---|---|---|
-| **LightWord** | Documents (.docx) | `LightWord-Setup-….exe` | `LightWord-….apk` |
+| **LightWord** | Documents (.docx) and Markdown (.md) | `LightWord-Setup-….exe` | `LightWord-….apk` |
 | **LightSheet** | Spreadsheets, survey data, statistics | `LightSheet-Setup-….exe` | `LightSheet-….apk` |
 | **LightSlides** | Presentations (.pptx) | `LightSlides-Setup-….exe` | `LightSlides-….apk` |
 
@@ -53,10 +53,12 @@ To remove an app, use Windows **Settings ▸ Apps**.
 
 ![A report in LightWord, with its headings beside the page and a numbered table](images/lightword.png)
 
-- Real pages, styles, tables, pictures, equations, footnotes, and numbered captions with lists of tables and figures.
+- **Templates** to start from: a report, a policy brief, a journal article, a thesis, a questionnaire and more, or your own.
+- Real pages, styles, tables, tab stops, pictures, equations, footnotes, and numbered captions with lists of tables and figures.
 - **References:** your own library, citations, and a change of citation style for the whole document.
 - **Review:** tracked changes, comments with replies, and comparing two versions of a document.
-- On Windows also mail merge, reading a PDF beside the document, and turning a scan or a PDF into text you can edit.
+- **Markdown:** opens and saves .md, .qmd and .Rmd files. What you don't change is written back letter for letter.
+- Mail merge, reading a PDF beside the document, and turning a PDF into text you can edit. On Windows also scans.
 
 ### LightSlides: slides that follow the report
 
@@ -76,7 +78,7 @@ The same apps fit a phone or a tablet. The longer analyses are more comfortable 
 
 - **What you don't change stays as it was.** Parts of a file that an app can't edit are kept as Word, Excel or PowerPoint wrote them.
 - On Windows, a copy of a file is kept before it is first overwritten. Unsaved work is offered again if an app closes by accident.
-- These are early versions (0.2). Keep a copy of important files, and check important results before you publish them.
+- These are early versions (0.3). Keep a copy of important files, and check important results before you publish them.
 
 ## Privacy
 
