@@ -106,6 +106,53 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ========================================================================
 MIT licence
+wllama (Windows), escape-string-regexp, JSZip, lie, immediate, setimmediate, OrderedMap, ProseMirror commands, ProseMirror dropcursor, ProseMirror gapcursor, ProseMirror history, ProseMirror keymap, ProseMirror model, ProseMirror state, ProseMirror tables, ProseMirror transform, ProseMirror view, rope-sequence, w3c-keyname, llama.cpp and ggml (Windows), JSON for Modern C++, in llama.cpp (Windows), cpp-httplib, in llama.cpp (Windows), Emscripten, in wllama (Windows), musl, in Emscripten (Windows)
+------------------------------------------------------------------------
+wllama (Windows): Copyright (c) 2024 Xuan Son NGUYEN
+escape-string-regexp: Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+JSZip: Copyright (c) 2009-2016 Stuart Knightley, David Duponchel, Franz Buchinger, António Afonso
+lie: Copyright (c) 2014-2018 Calvin Metcalf, Jordan Harband
+immediate: Copyright (c) 2012 Barnesandnoble.com, llc, Donavon West, Domenic Denicola, Brian Cavalier
+setimmediate: Copyright (c) 2012 Barnesandnoble.com, llc, Donavon West, and Domenic Denicola
+OrderedMap: Copyright (C) 2016 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
+ProseMirror commands: Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
+ProseMirror dropcursor: Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
+ProseMirror gapcursor: Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
+ProseMirror history: Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
+ProseMirror keymap: Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
+ProseMirror model: Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
+ProseMirror state: Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
+ProseMirror tables: Copyright (C) 2015-2016 by Marijn Haverbeke <marijnh@gmail.com> and others
+ProseMirror transform: Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
+ProseMirror view: Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
+rope-sequence: Copyright (C) 2016 by Marijn Haverbeke <marijn@haverbeke.berlin>
+w3c-keyname: Copyright (C) 2016 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
+llama.cpp and ggml (Windows): Copyright (c) 2023-2026 The ggml authors
+JSON for Modern C++, in llama.cpp (Windows): Copyright (c) 2013-2025 Niels Lohmann
+cpp-httplib, in llama.cpp (Windows): Copyright (c) 2017 yhirose
+Emscripten, in wllama (Windows): Copyright (c) 2010-2014 Emscripten authors
+musl, in Emscripten (Windows): Copyright © 2005-2020 Rich Felker, et al.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+MIT licence
 ccount, decode-named-character-reference, longest-streak, markdown-table, mdast-util-find-and-replace, mdast-util-from-markdown, mdast-util-gfm, mdast-util-gfm-autolink-literal, mdast-util-gfm-footnote, mdast-util-gfm-strikethrough, mdast-util-gfm-table, mdast-util-gfm-task-list-item, mdast-util-math, mdast-util-phrasing, mdast-util-to-markdown, mdast-util-to-string, micromark, micromark-core-commonmark, micromark-extension-gfm, micromark-extension-gfm-autolink-literal, micromark-extension-gfm-footnote, micromark-extension-gfm-strikethrough, micromark-extension-gfm-table, micromark-extension-gfm-task-list-item, micromark-extension-math, micromark-factory-destination, micromark-factory-label, micromark-factory-space, micromark-factory-title, micromark-factory-whitespace, micromark-util-character, micromark-util-chunked, micromark-util-classify-character, micromark-util-combine-extensions, micromark-util-decode-numeric-character-reference, micromark-util-decode-string, micromark-util-edit-map, micromark-util-html-tag-name, micromark-util-normalize-identifier, micromark-util-resolve-all, micromark-util-subtokenize, unist-util-is, unist-util-stringify-position, unist-util-visit, unist-util-visit-parents, zwitch
 ------------------------------------------------------------------------
 ccount: Copyright (c) 2015 Titus Wormer <tituswormer@gmail.com>
@@ -175,35 +222,6 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ========================================================================
-MIT licence
-escape-string-regexp, JSZip, lie, immediate, setimmediate, OrderedMap, ProseMirror commands, ProseMirror dropcursor, ProseMirror gapcursor, ProseMirror history, ProseMirror keymap, ProseMirror model, ProseMirror state, ProseMirror tables, ProseMirror transform, ProseMirror view, rope-sequence, w3c-keyname
-------------------------------------------------------------------------
-escape-string-regexp: Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
-JSZip: Copyright (c) 2009-2016 Stuart Knightley, David Duponchel, Franz Buchinger, António Afonso
-lie: Copyright (c) 2014-2018 Calvin Metcalf, Jordan Harband
-immediate: Copyright (c) 2012 Barnesandnoble.com, llc, Donavon West, Domenic Denicola, Brian Cavalier
-setimmediate: Copyright (c) 2012 Barnesandnoble.com, llc, Donavon West, and Domenic Denicola
-OrderedMap: Copyright (C) 2016 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
-ProseMirror commands: Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
-ProseMirror dropcursor: Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
-ProseMirror gapcursor: Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
-ProseMirror history: Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
-ProseMirror keymap: Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
-ProseMirror model: Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
-ProseMirror state: Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
-ProseMirror tables: Copyright (C) 2015-2016 by Marijn Haverbeke <marijnh@gmail.com> and others
-ProseMirror transform: Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
-ProseMirror view: Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
-rope-sequence: Copyright (C) 2016 by Marijn Haverbeke <marijn@haverbeke.berlin>
-w3c-keyname: Copyright (C) 2016 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
-========================================================================
 MIT and zlib licences
 pako
 ------------------------------------------------------------------------
@@ -255,9 +273,10 @@ freely, subject to the following restrictions:
 
 ========================================================================
 Apache License 2.0
-PDF.js (Windows), Kotlin standard library (Android), JetBrains annotations (Android)
+PDF.js (Windows), Wuffs, in wllama (Windows), Kotlin standard library (Android), JetBrains annotations (Android)
 ------------------------------------------------------------------------
 PDF.js (Windows): Copyright Mozilla Foundation
+Wuffs, in wllama (Windows): Copyright The Wuffs Authors
 Kotlin standard library (Android): Copyright JetBrains s.r.o. and Kotlin Programming Language contributors
 JetBrains annotations (Android): Copyright JetBrains s.r.o.
 
@@ -731,6 +750,37 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
+
+========================================================================
+BSD 3-clause licence
+Dawn (WebGPU), in wllama (Windows)
+------------------------------------------------------------------------
+Copyright 2017-2023 The Dawn & Tint Authors
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ========================================================================
 Licence of Microsoft’s WebView2 SDK

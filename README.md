@@ -12,7 +12,7 @@ Free, for Windows and Android. No account, no adverts, and your files stay on yo
 
 ## Which file do I need?
 
-Open the [download page](https://github.com/EDKOMANU/lightsuite-download/releases/latest) and look under **Assets**. Each app is on its own, so take only the ones you want. They are about 2 MB each.
+Open the [download page](https://github.com/EDKOMANU/lightsuite-download/releases/latest) and look under **Assets**. Each app is on its own, so take only the ones you want. They are 2 to 3 MB each, and LightWord for Windows about 5 MB.
 
 | App | For | Windows 10 and 11 | Android 8 and later |
 |---|---|---|---|
@@ -38,6 +38,8 @@ To remove an app, use Windows **Settings ▸ Apps**.
 
 **New versions:** the apps tell you when there is one. On Windows they install it when you say so; on Android your browser downloads it, and you open the file as you did the first time. You can also look at any time in **File ▸ About**.
 
+Every version, with what changed in it, is on the [releases page](https://github.com/EDKOMANU/lightsuite-download/releases). Take the newest one: it has all the repairs.
+
 ## What the apps do
 
 ### LightSheet: from raw data to a finished table
@@ -47,6 +49,7 @@ To remove an app, use Windows **Settings ▸ Apps**.
 - **Survey tables** with weights, strata and clusters: frequencies, crosstabs, indicators by background characteristics, and 95% confidence intervals that allow for the design.
 - **Analyses in R without code:** regression, survival, inequality and poverty, imputation, sample size, fertility and mortality rates, life tables and more. You choose the variables, and get the results on a sheet with the R script that made them.
 - **Dashboards** with filters, maps and trends, published as one web page that holds the estimates and not the records.
+- **Add-ons:** more analyses, from files that other people write. You see the code and what it does before you add one.
 - Everyday spreadsheet work too: formulas, charts, sorting, filters, conditional formatting, comments and printing.
 
 ### LightWord: long reports and manuscripts
@@ -57,6 +60,9 @@ To remove an app, use Windows **Settings ▸ Apps**.
 - Real pages, styles, tables, tab stops, pictures, equations, footnotes, and numbered captions with lists of tables and figures.
 - **References:** your own library, citations, and a change of citation style for the whole document.
 - **Review:** tracked changes, comments with replies, and comparing two versions of a document.
+- **Plagiarism check:** the passages your text shares with your own sources, or with published papers if you tick that, and what still needs a citation or quotation marks. The score is a guide for you: the services that universities use compare with far more texts, and theirs can be higher.
+- **Paraphrase (Windows):** a sentence in other words, by an AI model that works on your own computer after one free download of 1.3 GB. It shows the old and the new wording together, because the meaning can change. A paraphrase still needs its citation.
+- **Add-ons:** more commands, from files that other people write. The app says what one may do before you add it.
 - **Markdown:** opens and saves .md, .qmd and .Rmd files. What you don't change is written back letter for letter.
 - Mail merge, reading a PDF beside the document, and turning a PDF into text you can edit. On Windows also scans.
 
@@ -82,17 +88,21 @@ The same apps fit a phone or a tablet. The longer analyses are more comfortable 
 
 ## Privacy
 
-Your documents and data are not sent anywhere. The apps use the internet only for these things:
+Your documents and data stay on your device. The apps use the internet only for these things:
 
 - once a day, asking this page for the number of the newest version (you can switch it off in **File ▸ About**)
 - downloading an update, when you ask for it
 - looking up a reference by its DOI, title or web address, when you add one or read a PDF beside your document
 - downloading R packages or the boundaries of a country for a map, when an analysis needs them
+- downloading the model for Paraphrase, once, when you ask for it
+- **looking for your text in published papers, only when you tick that in the plagiarism check:** this sends short phrases of up to eight words, never the document itself
+- what an add-on sends, if you add one that uses the internet; the app names the server first
 
 The whole [privacy policy](PRIVACY.md) names each service and what is sent to it.
 
 ## Good to know
 
+- **Word can't open a file you saved with LightWord 0.3.0 or earlier?** Open it in the newest LightWord, which repairs it, and save it again. Check the parts you pasted, and where *[reference missing]* stands in yellow, add that citation again.
 - **R is optional.** The survey tables and dashboards work without it. The analyses and Chart Studio use the R on your computer. If you have none, they download a version that runs inside the app (about 30 MB, once).
 - **Checked against R.** The survey estimates are tested against R's `survey` package.
 - **Help is inside the app:** press **F1** in LightSheet or LightSlides.
