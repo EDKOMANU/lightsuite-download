@@ -29,6 +29,8 @@ You don't need `latest.json` or the source code files.
 1. Download the `.exe` file and open it. It needs no administrator rights.
 2. Windows may say that it protected your PC, because it doesn't know the publisher yet. If you downloaded the file from this page, choose **More info**, then **Run anyway**.
 
+If it says ***Smart App Control* blocked an app that may be unsafe**, there is no *Run anyway*. This Windows 11 setting blocks programs that Microsoft doesn't know yet and that have no certificate, and ours have none. It doesn't mean that something harmful was found. We don't advise switching it off, because it protects your whole computer. A version for the Microsoft Store is on its way and is the one for such a computer; until then, you can use the Android apps.
+
 To remove an app, use Windows **Settings ▸ Apps**.
 
 **Android phone or tablet**
