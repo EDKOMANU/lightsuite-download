@@ -1,10 +1,10 @@
 # EdSuite
 
-**An office suite for data scientists and researchers.** Three small apps for documents, spreadsheets and presentations. They work with Word, Excel and PowerPoint files, and add what a survey report needs: weighted tables, analyses in R without writing code, and charts and tables that stay linked from the data to the report to the slides.
+**An office suite for data scientists and researchers.** On Windows, **EdSuite** is one app for documents, spreadsheets and presentations. Each of its parts is also a small app of its own, for Windows and Android: **LightWord**, **LightSheet** and **LightSlides**. They work with Word, Excel and PowerPoint files, and add what a survey report needs: weighted tables, analyses in R without writing code, and charts and tables that stay linked from the data to the report to the slides.
 
 Free, for Windows and Android. No account, no adverts, and your files stay on your device.
 
-### [⬇ Download the newest version](https://github.com/EDKOMANU/lightsuite-download/releases/latest)
+### [⬇ Download the newest version](https://github.com/EDKOMANU/EdSuite-download/releases/latest)
 
 ![A dashboard in LightSheet: the share of households with electricity, by type of locality, region and wealth, with confidence intervals](images/lightsheet.png)
 
@@ -12,13 +12,18 @@ Free, for Windows and Android. No account, no adverts, and your files stay on yo
 
 ## Which file do I need?
 
-Open the [download page](https://github.com/EDKOMANU/lightsuite-download/releases/latest) and look under **Assets**. Each app is on its own, so take only the ones you want. They are 2 to 3 MB each, and LightWord for Windows about 5 MB.
+Open the [download page](https://github.com/EDKOMANU/EdSuite-download/releases/latest). The table at its top leads to the newest file of each app.
 
 | App | For | Windows 10 and 11 | Android 8 and later |
 |---|---|---|---|
+| **EdSuite** | All three in one window, with a tab for each file | `EdSuite-Setup-….exe` | not here |
 | **LightWord** | Documents (.docx) and Markdown (.md) | `LightWord-Setup-….exe` | `LightWord-….apk` |
 | **LightSheet** | Spreadsheets, survey data, statistics | `LightSheet-Setup-….exe` | `LightSheet-….apk` |
 | **LightSlides** | Presentations (.pptx) | `LightSlides-Setup-….exe` | `LightSlides-….apk` |
+
+**On Windows, take EdSuite if you want all three.** Its parts, *Write*, *Sheets* and *Slides*, are the same as LightWord, LightSheet and LightSlides, and so are their files. If you want only one of them, take that app: it is smaller.
+
+**If you have the three apps already,** EdSuite can stand beside them. Its first start copies your reference library, templates, designs and settings from them; after that, each keeps its own. Remove the apps when you no longer need them.
 
 You don't need `latest.json` or the source code files.
 
@@ -38,13 +43,13 @@ To remove an app, use Windows **Settings ▸ Apps**.
 1. Download the `.apk` file and open it.
 2. Android asks whether your browser may install apps. Allow it, then press **Install**.
 
-**New versions:** the apps tell you when there is one. On Windows they install it when you say so; on Android your browser downloads it, and you open the file as you did the first time. You can also look at any time in **File ▸ About**.
+**New versions:** the apps tell you when there is one. On Windows they install it when you say so, and EdSuite opens your files again afterwards; on Android your browser downloads it, and you open the file as you did the first time. You can also look at any time in **File ▸ About**.
 
-Every version, with what changed in it, is on the [releases page](https://github.com/EDKOMANU/lightsuite-download/releases). Take the newest one: it has all the repairs.
+Every version, with what changed in it, is on the [releases page](https://github.com/EDKOMANU/EdSuite-download/releases). Take the newest one: it has all the repairs.
 
 ## What the apps do
 
-### LightSheet: from raw data to a finished table
+### LightSheet (Sheets in EdSuite): from raw data to a finished table
 
 - Opens Excel, OpenDocument and CSV files, and data from **SPSS, Stata, SAS and R** with its labels. Also Parquet and Arrow, and files with more rows than Excel can hold.
 - **Cleaning by clicking:** labels, codes, missing values, duplicates and checks. Every step is kept in a log, and can be run again or turned into a Stata or R script.
@@ -54,7 +59,7 @@ Every version, with what changed in it, is on the [releases page](https://github
 - **Add-ons:** more analyses, from files that other people write. You see the code and what it does before you add one.
 - Everyday spreadsheet work too: formulas, charts, sorting, filters, conditional formatting, comments and printing.
 
-### LightWord: long reports and manuscripts
+### LightWord (Write in EdSuite): long reports and manuscripts
 
 ![A report in LightWord, with its headings beside the page and a numbered table](images/lightword.png)
 
@@ -68,7 +73,7 @@ Every version, with what changed in it, is on the [releases page](https://github
 - **Markdown:** opens and saves .md, .qmd and .Rmd files. What you don't change is written back letter for letter.
 - Mail merge, reading a PDF beside the document, and turning a PDF into text you can edit. On Windows also scans.
 
-### LightSlides: slides that follow the report
+### LightSlides (Slides in EdSuite): slides that follow the report
 
 ![A presentation in LightSlides, with a chart of urban and rural households](images/lightslides.png)
 
@@ -86,7 +91,7 @@ The same apps fit a phone or a tablet. The longer analyses are more comfortable 
 
 - **What you don't change stays as it was.** Parts of a file that an app can't edit are kept as Word, Excel or PowerPoint wrote them.
 - On Windows, a copy of a file is kept before it is first overwritten. Unsaved work is offered again if an app closes by accident.
-- These are early versions (0.3). Keep a copy of important files, and check important results before you publish them.
+- These are early versions. Keep a copy of important files, and check important results before you publish them.
 
 ## Privacy
 
@@ -104,19 +109,19 @@ The whole [privacy policy](PRIVACY.md) names each service and what is sent to it
 
 ## Good to know
 
-- **Word can't open a file you saved with LightWord 0.3.0 or earlier?** Open it in the newest LightWord, which repairs it, and save it again. Check the parts you pasted, and where *[reference missing]* stands in yellow, add that citation again.
+- **Word can't open a file you saved with LightWord 0.3.0 or earlier?** Open it in EdSuite or the newest LightWord, which repair it, and save it again. Check the parts you pasted, and where *[reference missing]* stands in yellow, add that citation again.
 - **R is optional.** The survey tables and dashboards work without it. The analyses and Chart Studio use the R on your computer. If you have none, they download a version that runs inside the app (about 30 MB, once).
 - **Checked against R.** The survey estimates are tested against R's `survey` package.
-- **Help is inside the app:** press **F1** in LightSheet or LightSlides.
+- **Help is inside the app:** press **F1** in LightSheet or LightSlides, or in Sheets or Slides in EdSuite.
 
 ## Questions and problems
 
-[Open an issue](https://github.com/EDKOMANU/lightsuite-download/issues). Say which app and version you use (**File ▸ About**), what you did, and what happened. Everyone can read issues, so please don't attach confidential documents or survey records.
+[Open an issue](https://github.com/EDKOMANU/EdSuite-download/issues). Say which app and version you use (**File ▸ About**), what you did, and what happened. Everyone can read issues, so please don't attach confidential documents or survey records.
 
 ## Built with the work of others
 
-The apps contain open-source fonts and code by many people, among them ProseMirror, PDF.js, JSZip and the Carlito fonts. Whose work is in each app, and on what terms: [LightWord](licences/LightWord.txt), [LightSheet](licences/LightSheet.txt), [LightSlides](licences/LightSlides.txt).
+The apps contain open-source fonts and code by many people, among them ProseMirror, PDF.js, JSZip and the Carlito fonts. Whose work is in each app, and on what terms: [LightWord](licences/LightWord.txt), [LightSheet](licences/LightSheet.txt), [LightSlides](licences/LightSlides.txt). EdSuite has all of it.
 
 ---
 
-LightSuite is independent and has no connection with Microsoft. Word, Excel and PowerPoint are trademarks of Microsoft.
+EdSuite, LightWord, LightSheet and LightSlides are independent and have no connection with Microsoft. Word, Excel and PowerPoint are trademarks of Microsoft.
