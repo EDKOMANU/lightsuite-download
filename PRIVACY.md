@@ -34,4 +34,4 @@ The apps are not aimed at children, and collect nothing from anyone.
 
 ## Changes and questions
 
-If this policy changes, the new text appears on this page with its date. For questions, [open an issue](https://github.com/EDKOMANU/lightsuite-download/issues) on our downloads page. That needs a free GitHub account. Everyone can read what is written there, so please leave out personal details and confidential documents. GitHub keeps it under its own privacy policy.
+If this policy changes, the new text appears on this page with its date. For questions, [open an issue](https://github.com/EDKOMANU/EdSuite-download/issues) on our downloads page. That needs a free GitHub account. Everyone can read what is written there, so please leave out personal details and confidential documents. GitHub keeps it under its own privacy policy.
