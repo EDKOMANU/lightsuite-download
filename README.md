@@ -1,4 +1,4 @@
-# LightSuite
+# EdSuite
 
 **An office suite for data scientists and researchers.** Three small apps for documents, spreadsheets and presentations. They work with Word, Excel and PowerPoint files, and add what a survey report needs: weighted tables, analyses in R without writing code, and charts and tables that stay linked from the data to the report to the slides.
 
